@@ -1,0 +1,5 @@
+passo 1- cd desktop
+passo2- mkdir flor
+passo3- cd flor
+passo4- git init
+passo5- criar documento no repostorio
